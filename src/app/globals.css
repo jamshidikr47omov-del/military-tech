@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+/* Tailwind v4 theme tokens used by the project */
+@theme {
+  --color-midnight: #0b1220;
+  --color-deep-blue: #172337;
+  --color-navy: #1e3a5f;
+  --color-navy-light: #254a78;
+  --color-gold: #c6a66b;
+  --color-gold-light: #d4b87a;
+  --color-gold-dark: #a88b55;
+  --color-success: #22c55e;
+  --color-error: #ef4444;
+  --color-warning: #f59e0b;
+  --color-info: #3b82f6;
+}
+
+/* ===== MILITARY TECHNOLOGY DESIGN SYSTEM ===== */
+
+:root {
+  --color-midnight: #0b1220;
+  --color-deep-blue: #172337;
+  --color-navy: #1e3a5f;
+  --color-navy-light: #254a78;
+  --color-gold: #c6a66b;
+  --color-gold-light: #d4b87a;
+  --color-gold-dark: #a88b55;
+  --color-white: #f8fafc;
+  --color-gray-100: #e2e8f0;
+  --color-gray-200: #cbd5e1;
+  --color-gray-300: #94a3b8;
+  --color-gray-400: #64748b;
+  --color-gray-500: #475569;
+  --color-success: #22c55e;
+  --color-error: #ef4444;
+  --color-warning: #f59e0b;
+  --color-info: #3b82f6;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0b1220;
+  color: #f8fafc;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: rgba(198, 166, 107, 0.3);
+  color: #f8fafc;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b1220;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e3a5f;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #254a78;
+}
+
+/* Glass Effect Utility */
+.glass {
+  background: rgba(23, 35, 55, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Gold gradient text */
+.text-gradient-gold {
+  background: linear-gradient(135deg, #c6a66b 0%, #d4b87a 50%, #c6a66b 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
